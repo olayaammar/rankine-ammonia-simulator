@@ -1,0 +1,101 @@
+{
+  "P_low_Pa": 613144.93275,
+  "P_high_Pa": 854616.59325,
+  "ammonia_mass_kg_s": 1.0,
+  "turbine_efficiency": 0.75,
+  "pump_efficiency": 0.75,
+  "cold_feed": {
+    "T_K": 278.15,
+    "P_Pa": 101325.0,
+    "mass_kg_s": 35.3563789201158,
+    "z_NH3": 0.5
+  },
+  "hot_feed": {
+    "T_K": 298.15,
+    "P_Pa": 101325.0,
+    "mass_kg_s": 180.7714591,
+    "z_NH3": 0.0
+  },
+  "condenser_vapor": 0.0,
+  "evaporator_vapor": 1.0,
+  "kij": -0.2533,
+  "compounds": {
+    "Ammonia": {
+      "M": 0.01703052,
+      "Tc": 405.4,
+      "Pc": 11353000.0,
+      "omega": 0.256,
+      "Vc": 7.247e-05,
+      "cp": [
+        33239.0,
+        -913.64,
+        10.802,
+        0.00021047,
+        -4.1739e-08
+      ],
+      "psat": [
+        62.8849,
+        -4136.862,
+        -6.320663,
+        9.203947e-06,
+        2.0
+      ],
+      "rho": [
+        4.0518,
+        0.27129,
+        405.4,
+        0.31349,
+        0.0
+      ]
+    },
+    "Water": {
+      "M": 0.01801528,
+      "Tc": 647.14,
+      "Pc": 22064000.0,
+      "omega": 0.344,
+      "Vc": 5.595e-05,
+      "cp": [
+        33200.0,
+        -878.9001,
+        8.436956,
+        0.00207627,
+        -6.467085e-07
+      ],
+      "psat": [
+        74.55502,
+        -7295.586,
+        -7.442448,
+        4.2881e-06,
+        2.0
+      ],
+      "rho": [
+        32.51621,
+        -3.213004,
+        7.92411,
+        -7.359898,
+        2.703522
+      ]
+    }
+  },
+  "property_package": "Peng-Robinson (PR)",
+  "caloric_method": "LeeKesler",
+  "version": "8.6.6.0",
+  "eos_caloric_mode": "EOS",
+  "python_caloric_method": "PR",
+  "exchanger_specs": {
+    "HX-2": {
+      "CalculationMode": "OutletVaporFraction1",
+      "OutletVaporFraction1": "1",
+      "HeatLoss": "0",
+      "HotSidePressureDrop": "0",
+      "ColdSidePressureDrop": "0"
+    },
+    "HX-3": {
+      "CalculationMode": "OutletVaporFraction1",
+      "OutletVaporFraction1": "0",
+      "HeatLoss": "0",
+      "HotSidePressureDrop": "0",
+      "ColdSidePressureDrop": "0"
+    }
+  }
+}

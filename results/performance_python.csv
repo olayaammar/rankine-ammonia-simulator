@@ -1,0 +1,15 @@
+indicator,value
+net_power_kW,31.6949884424
+thermal_efficiency_percent,2.48472045251
+back_work_ratio_percent,1.60424387871
+carnot_internal_percent,3.41122222244
+carnot_sources_percent,6.70803286936
+turbine_specific_work_kJ_kg,32.2117433635
+pump_specific_work_kJ_kg,0.516754921135
+condensed_NH3_kg_s,0.98468343042
+evaporated_NH3_kg_s,1
+turbine_isentropic_efficiency,0.75
+pump_efficiency,0.75
+pump_inlet_density_kg_m3,623.046246549
+turbine_isentropic_outlet_h_kJ_kg,-84.3032256471
+turbine_isentropic_outlet_s_kJ_kgK,-1.14489630012

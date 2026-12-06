@@ -1,0 +1,34 @@
+Méthode calorique Python : LK
+DWSIM sauvegardé : 8.6.6.0
+Cas identique aux données source : True
+
+Puissances (kW) :
+  item        DWSIM       Python  absolute_error  relative_error_percent
+   X-1   32.2100366   31.9147150       0.2953216               0.9168620
+PUMP-1    0.5167549    0.5167549       0.0000000               0.0000075
+  HX-3 1243.8327806 1231.7984321      12.0343486               0.9675214
+  HX-2 1275.5259568 1263.1963922      12.3295646               0.9666259
+
+Performances :
+                     property       DWSIM      Python  absolute_error  relative_error_percent
+                 net_power_kW  31.6932817  31.3979601       0.2953216               0.9318114
+   thermal_efficiency_percent   2.4847226   2.4855961       0.0008735               0.0351543
+      back_work_ratio_percent   1.6043288   1.6191745       0.0148457               0.9253537
+      carnot_internal_percent   3.4112335   3.4112222       0.0000113               0.0003315
+       carnot_sources_percent   6.7080329   6.7080329       0.0000000               0.0000000
+  turbine_specific_work_kJ_kg  32.2100366  31.9147150       0.2953216               0.9168620
+     pump_specific_work_kJ_kg   0.5167549   0.5167549       0.0000000               0.0000075
+           condensed_NH3_kg_s   0.9846843   0.9833266       0.0013577               0.1378842
+          evaporated_NH3_kg_s   1.0000000   1.0000000       0.0000000               0.0000000
+turbine_isentropic_efficiency   0.7500000   0.7500000       0.0000000               0.0000000
+              pump_efficiency   0.7500000   0.7500000       0.0000000               0.0000000
+     pump_inlet_density_kg_m3 623.0462933 623.0462465       0.0000468               0.0000075
+
+Résidu énergétique maximal Python : 3.041e-09 kW
+Résidu énergétique maximal DWSIM sauvegardé : 2.463e-02 kW
+Résidu massique maximal Python : 0.000e+00 kg/s
+
+Eau profonde (mélange NH3/H2O 50/50 molaire) : T sortie Python 7.14831 °C, DWSIM 7.04328 °C.
+Titre molaire vapeur entrée : Python 0.16921504, DWSIM 0.17235735.
+Pas de réaction chimique : conversion et rendement chimique non applicables.
+Comparaison à un fichier DWSIM sauvegardé, non à une nouvelle exécution DWSIM ni à des mesures expérimentales.

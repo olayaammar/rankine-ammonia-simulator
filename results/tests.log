@@ -1,0 +1,15 @@
+test_alternative_method (test_cycle.TestCycle.test_alternative_method) ... ok
+test_cycle_closure (test_cycle.TestCycle.test_cycle_closure) ... ok
+test_equilibrium (test_cycle.TestCycle.test_equilibrium) ... ok
+test_independent_response (test_cycle.TestCycle.test_independent_response) ... ok
+test_mass_energy (test_cycle.TestCycle.test_mass_energy) ... ok
+test_ph_ps (test_cycle.TestCycle.test_ph_ps) ... ok
+test_reference_agreement (test_cycle.TestCycle.test_reference_agreement) ... ok
+test_saturation (test_cycle.TestCycle.test_saturation) ... ok
+test_source_composition (test_cycle.TestCycle.test_source_composition) ... ok
+test_zero_relative_error (test_cycle.TestCycle.test_zero_relative_error) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.155s
+
+OK

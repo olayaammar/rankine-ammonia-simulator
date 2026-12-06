@@ -1,0 +1,71 @@
+group,item,property,DWSIM,Python,delta,absolute_error,relative_error_percent,note
+balance,X-1,mass_in_kg_s,1,1,0,0,0,
+balance,X-1,mass_out_kg_s,1,1,0,0,0,
+balance,X-1,mass_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,X-1,NH3_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,X-1,H2O_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,X-1,enthalpy_in_kW,-41.3525132239,-41.3542344957,-0.00172127182599,0.00172127182599,0.00416243582746,
+balance,X-1,enthalpy_out_kW,-73.5625392499,-73.5659778592,-0.00343860932637,0.00343860932637,0.00467440270745,
+balance,X-1,heat_in_kW,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,X-1,work_out_kW,32.2100366139,32.2117433635,0.00170674963169,0.00170674963169,0.0052988130754,
+balance,X-1,energy_residual_kW,-1.05878686938e-05,0,1.05878686938e-05,1.05878686938e-05,100,
+balance,HX-3,mass_in_kg_s,36.3563789201,36.3563789201,0,0,0,
+balance,HX-3,mass_out_kg_s,36.3563789201,36.3563789201,0,0,0,
+balance,HX-3,mass_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,HX-3,NH3_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,HX-3,H2O_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,HX-3,enthalpy_in_kW,-67851.1569727,-68020.8230171,-169.666044441,169.666044441,0.250056228974,
+balance,HX-3,enthalpy_out_kW,-67851.1816057,-68020.8230171,-169.6414114,169.6414114,0.250019833679,
+balance,HX-3,heat_in_kW,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,HX-3,work_out_kW,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,HX-3,energy_residual_kW,0.0246330402006,-1.00408215076e-09,-0.0246330412047,0.0246330412047,100.000004076,
+balance,PUMP-1,mass_in_kg_s,1,1,0,0,0,
+balance,PUMP-1,mass_out_kg_s,1,1,0,0,0,
+balance,PUMP-1,mass_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,PUMP-1,NH3_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,PUMP-1,H2O_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,PUMP-1,enthalpy_in_kW,-1317.39531987,-1317.46673743,-0.0714175612081,0.0714175612081,0.00542111848515,
+balance,PUMP-1,enthalpy_out_kW,-1316.87856499,-1316.94998251,-0.0714175224327,0.0714175224327,0.00542324283585,
+balance,PUMP-1,heat_in_kW,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,PUMP-1,work_out_kW,-0.516754882352,-0.516754921135,-3.87833212212e-08,3.87833212212e-08,7.50516783599e-06,
+balance,PUMP-1,energy_residual_kW,-7.92410581596e-12,0,7.92410581596e-12,7.92410581596e-12,100,
+balance,HX-2,mass_in_kg_s,181.7714591,181.7714591,0,0,0,
+balance,HX-2,mass_out_kg_s,181.7714591,181.7714591,0,0,0,
+balance,HX-2,mass_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,HX-2,NH3_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,HX-2,H2O_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,HX-2,enthalpy_in_kW,-459941.678516,-459967.269309,-25.5907929897,25.5907929897,0.00556392129374,
+balance,HX-2,enthalpy_out_kW,-459941.678412,-459967.269309,-25.5908964314,25.5908964314,0.00556394378517,
+balance,HX-2,heat_in_kW,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,HX-2,work_out_kW,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,HX-2,energy_residual_kW,-0.000103441881947,-1.7462298274e-10,0.000103441707324,0.000103441707324,99.9998311873,
+balance,R-1,mass_in_kg_s,1,1,0,0,0,
+balance,R-1,mass_out_kg_s,1,1,0,0,0,
+balance,R-1,mass_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,R-1,NH3_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,R-1,H2O_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,R-1,enthalpy_in_kW,-41.3525132239,-41.3542344957,-0.00172127182599,0.00172127182599,0.00416243582746,
+balance,R-1,enthalpy_out_kW,-41.3525132239,-41.3542344957,-0.00172127182599,0.00172127182599,0.00416243582746,
+balance,R-1,heat_in_kW,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,R-1,work_out_kW,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,R-1,energy_residual_kW,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,Cycle NH3,mass_in_kg_s,1,1,0,0,0,
+balance,Cycle NH3,mass_out_kg_s,1,1,0,0,0,
+balance,Cycle NH3,mass_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,Cycle NH3,NH3_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,Cycle NH3,H2O_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,Cycle NH3,enthalpy_in_kW,-41.3525132239,-41.3542344957,-0.00172127182599,0.00172127182599,0.00416243582746,
+balance,Cycle NH3,enthalpy_out_kW,-41.3525132239,-41.3542344957,-0.00172127182599,0.00172127182599,0.00416243582746,
+balance,Cycle NH3,heat_in_kW,31.6931761833,31.6949884424,0.0018122590609,0.0018122590609,0.00571813645441,
+balance,Cycle NH3,work_out_kW,31.6932817315,31.6949884424,0.00170671084837,0.00170671084837,0.00538508717029,
+balance,Cycle NH3,energy_residual_kW,-0.000105548212694,-1.63424829225e-13,0.000105548212531,0.000105548212531,99.9999998452,
+balance,Installation globale,mass_in_kg_s,216.12783802,216.12783802,0,0,0,
+balance,Installation globale,mass_out_kg_s,216.12783802,216.12783802,0,0,0,
+balance,Installation globale,mass_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,Installation globale,NH3_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,Installation globale,H2O_residual_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,Installation globale,enthalpy_in_kW,-526402.394384,-526597.576366,-195.181981299,195.181981299,0.0370784752085,
+balance,Installation globale,enthalpy_out_kW,-526434.112185,-526629.271354,-195.159168998,195.159168998,0.0370719078572,
+balance,Installation globale,heat_in_kW,0,0,0,0,,Référence nulle : écart relatif non défini
+balance,Installation globale,work_out_kW,31.6932817315,31.6949884424,0.00170671084837,0.00170671084837,0.00538508717029,
+balance,Installation globale,energy_residual_kW,0.0245190103961,-1.16317977472e-09,-0.0245190115593,0.0245190115593,100.000004744,

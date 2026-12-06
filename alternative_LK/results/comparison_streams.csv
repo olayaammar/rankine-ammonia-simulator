@@ -1,0 +1,217 @@
+group,item,property,DWSIM,Python,delta,absolute_error,relative_error_percent,note
+stream,1,T_K,293.149990533,293.149989789,-7.44392991692e-07,7.44392991692e-07,2.53929051929e-07,
+stream,1,P_Pa,854616.59325,854616.59325,0,0,0,
+stream,1,mass_kg_s,1,1,0,0,0,
+stream,1,mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,1,h_kJ_kg,-41.3525132239,-52.3788158886,-11.0263026646,11.0263026646,26.6641657423,
+stream,1,s_kJ_kgK,-1.14483455195,-1.17893570297,-0.0341011510212,0.0341011510212,2.97869687486,
+stream,1,vapor_mol,1,1,0,0,0,
+stream,1,vapor_mass,1,1,0,0,0,
+stream,1,z_NH3,1,1,0,0,0,
+stream,1,z_H2O,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,1,liquid_NH3,,,,,,Phase absente / non applicable
+stream,1,liquid_H2O,,,,,,Phase absente / non applicable
+stream,1,vapor_NH3,1,1,0,0,0,
+stream,1,vapor_H2O,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,1,T_C,19.999990533,19.9999897886,-7.44392991692e-07,7.44392991692e-07,2.53929051929e-07,Écart relatif sur Kelvin
+stream,1,P_atm,8.43441,8.43441,0,0,0,
+stream,1,mass_NH3_kg_s,1,1,0,0,0,
+stream,1,mass_H2O_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,1,vapor_kg_s,1,1,0,0,0,
+stream,1,liquid_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,1,NH3_mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,1,H2O_mol_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,1,liquid_mol_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,1,vapor_mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,2,T_K,283.149959761,283.149992192,3.24305798927e-05,3.24305798927e-05,1.14534997356e-05,
+stream,2,P_Pa,613144.93275,613144.93275,0,0,0,
+stream,2,mass_kg_s,1,1,0,0,0,
+stream,2,mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,2,h_kJ_kg,-73.5625392499,-84.2935309167,-10.7309916668,10.7309916668,14.5875764705,
+stream,2,s_kJ_kgK,-1.10691261238,-1.14136387233,-0.0344512599513,0.0344512599513,3.11237396393,
+stream,2,vapor_mol,0.984684339633,0.983326615032,-0.0013577246013,0.0013577246013,0.137884248449,
+stream,2,vapor_mass,0.984684339633,0.983326615032,-0.0013577246013,0.0013577246013,0.13788424845,
+stream,2,z_NH3,1,1,0,0,0,
+stream,2,z_H2O,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,2,liquid_NH3,1,1,0,0,0,
+stream,2,liquid_H2O,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,2,vapor_NH3,1,1,0,0,0,
+stream,2,vapor_H2O,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,2,T_C,9.99995976129,9.99999219187,3.24305798927e-05,3.24305798927e-05,1.14534997356e-05,Écart relatif sur Kelvin
+stream,2,P_atm,6.05127,6.05127,0,0,0,
+stream,2,mass_NH3_kg_s,1,1,0,0,0,
+stream,2,mass_H2O_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,2,vapor_kg_s,0.984684339633,0.983326615032,-0.0013577246013,0.0013577246013,0.13788424845,
+stream,2,liquid_kg_s,0.0153156603669,0.0166733849682,0.0013577246013,0.0013577246013,8.86494325922,
+stream,2,NH3_mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,2,H2O_mol_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,2,liquid_mol_s,0.899306678065,0.979029704802,0.0797230267368,0.0797230267368,8.86494325921,
+stream,2,vapor_mol_s,57.8188064506,57.7390834239,-0.0797230267368,0.0797230267368,0.137884248449,
+stream,3,T_K,283.149959761,283.149992192,3.24305798927e-05,3.24305798927e-05,1.14534997356e-05,
+stream,3,P_Pa,613144.93275,613144.93275,0,0,0,
+stream,3,mass_kg_s,1,1,0,0,0,
+stream,3,mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,3,h_kJ_kg,-1317.39531987,-1316.09196298,1.30335689724,1.30335689724,0.0989343804079,
+stream,3,s_kJ_kgK,-5.50014165186,-5.49179489059,0.00834676126867,0.00834676126867,0.151755387352,
+stream,3,vapor_mol,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,3,vapor_mass,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,3,z_NH3,1,1,0,0,0,
+stream,3,z_H2O,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,3,liquid_NH3,1,1,0,0,0,
+stream,3,liquid_H2O,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,3,vapor_NH3,,,,,,Phase absente / non applicable
+stream,3,vapor_H2O,,,,,,Phase absente / non applicable
+stream,3,T_C,9.99995976129,9.99999219187,3.24305798927e-05,3.24305798927e-05,1.14534997356e-05,Écart relatif sur Kelvin
+stream,3,P_atm,6.05127,6.05127,0,0,0,
+stream,3,mass_NH3_kg_s,1,1,0,0,0,
+stream,3,mass_H2O_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,3,vapor_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,3,liquid_kg_s,1,1,0,0,0,
+stream,3,NH3_mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,3,H2O_mol_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,3,liquid_mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,3,vapor_mol_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,4,T_K,283.226992,283.219133592,-0.00785840800819,0.00785840800819,0.00277459713592,
+stream,4,P_Pa,854616.59325,854616.59325,0,0,0,
+stream,4,mass_kg_s,1,1,0,0,0,
+stream,4,mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,4,h_kJ_kg,-1316.87856499,-1315.57520805,1.30335693615,1.30335693615,0.0989732060949,
+stream,4,s_kJ_kgK,-5.49983888453,-5.49156438576,0.00827449876874,0.00827449876874,0.150449839395,
+stream,4,vapor_mol,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,4,vapor_mass,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,4,z_NH3,1,1,0,0,0,
+stream,4,z_H2O,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,4,liquid_NH3,1,1,0,0,0,
+stream,4,liquid_H2O,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,4,vapor_NH3,,,,,,Phase absente / non applicable
+stream,4,vapor_H2O,,,,,,Phase absente / non applicable
+stream,4,T_C,10.0769919997,10.0691335917,-0.00785840800819,0.00785840800819,0.00277459713592,Écart relatif sur Kelvin
+stream,4,P_atm,8.43441,8.43441,0,0,0,
+stream,4,mass_NH3_kg_s,1,1,0,0,0,
+stream,4,mass_H2O_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,4,vapor_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,4,liquid_kg_s,1,1,0,0,0,
+stream,4,NH3_mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,4,H2O_mol_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,4,liquid_mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,4,vapor_mol_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,1A,T_K,293.149990533,293.149989789,-7.44392991692e-07,7.44392991692e-07,2.53929051929e-07,
+stream,1A,P_Pa,854616.59325,854616.59325,0,0,0,
+stream,1A,mass_kg_s,1,1,0,0,0,
+stream,1A,mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,1A,h_kJ_kg,-41.3525132239,-52.3788158886,-11.0263026646,11.0263026646,26.6641657423,
+stream,1A,s_kJ_kgK,-1.14483455195,-1.17893570297,-0.0341011510212,0.0341011510212,2.97869687486,
+stream,1A,vapor_mol,1,1,0,0,0,
+stream,1A,vapor_mass,1,1,0,0,0,
+stream,1A,z_NH3,1,1,0,0,0,
+stream,1A,z_H2O,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,1A,liquid_NH3,,,,,,Phase absente / non applicable
+stream,1A,liquid_H2O,,,,,,Phase absente / non applicable
+stream,1A,vapor_NH3,1,1,0,0,0,
+stream,1A,vapor_H2O,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,1A,T_C,19.999990533,19.9999897886,-7.44392991692e-07,7.44392991692e-07,2.53929051929e-07,Écart relatif sur Kelvin
+stream,1A,P_atm,8.43441,8.43441,0,0,0,
+stream,1A,mass_NH3_kg_s,1,1,0,0,0,
+stream,1A,mass_H2O_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,1A,vapor_kg_s,1,1,0,0,0,
+stream,1A,liquid_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,1A,NH3_mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,1A,H2O_mol_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,1A,liquid_mol_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,1A,vapor_mol_s,58.7181131287,58.7181131287,-2.13162820728e-14,2.13162820728e-14,3.63027368167e-14,
+stream,DEPTH WATER IN,T_K,278.15,278.15,0,0,0,
+stream,DEPTH WATER IN,P_Pa,101325,101325,0,0,0,
+stream,DEPTH WATER IN,mass_kg_s,35.3563789201,35.3563789201,0,0,0,
+stream,DEPTH WATER IN,mol_s,2017.72417352,2017.72417352,1.13686837722e-12,1.13686837722e-12,5.63440926237e-14,
+stream,DEPTH WATER IN,h_kJ_kg,-1916.9834837,-1771.62398019,145.359503516,145.359503516,7.58272070425,
+stream,DEPTH WATER IN,s_kJ_kgK,-5.47913221227,-5.40722740449,0.0719048077801,0.0719048077801,1.31233934489,
+stream,DEPTH WATER IN,vapor_mol,0.17235735354,0.169215042298,-0.00314231124251,0.00314231124251,1.82313732369,
+stream,DEPTH WATER IN,vapor_mass,0.167541121436,0.16448661848,-0.00305450295594,0.00305450295594,1.82313627231,
+stream,DEPTH WATER IN,z_NH3,0.5,0.5,0,0,0,
+stream,DEPTH WATER IN,z_H2O,0.5,0.5,0,0,0,
+stream,DEPTH WATER IN,liquid_NH3,0.396450078888,0.398724742853,0.00227466396522,0.00227466396522,0.573757980223,
+stream,DEPTH WATER IN,liquid_H2O,0.603549921112,0.601275257147,-0.00227466396522,0.00227466396522,0.376880832165,
+stream,DEPTH WATER IN,vapor_NH3,0.997225249167,0.997225063935,-1.85232036376e-07,1.85232036376e-07,1.85747439238e-05,
+stream,DEPTH WATER IN,vapor_H2O,0.00277475083326,0.0027749360653,1.85232036146e-07,1.85232036146e-07,0.00667562773297,
+stream,DEPTH WATER IN,T_C,5,5,0,0,0,Écart relatif sur Kelvin
+stream,DEPTH WATER IN,P_atm,1,1,0,0,0,
+stream,DEPTH WATER IN,mass_NH3_kg_s,17.1814459458,17.1814459458,0,0,0,
+stream,DEPTH WATER IN,mass_H2O_kg_s,18.1749329743,18.1749329743,0,0,0,
+stream,DEPTH WATER IN,vapor_kg_s,5.92364737419,5.81565121027,-0.107996163923,0.107996163923,1.82313627231,
+stream,DEPTH WATER IN,liquid_kg_s,29.4327315459,29.5407277098,0.107996163923,0.107996163923,0.366925386297,
+stream,DEPTH WATER IN,NH3_mol_s,1008.86208676,1008.86208676,5.68434188608e-13,5.68434188608e-13,5.63440926237e-14,
+stream,DEPTH WATER IN,H2O_mol_s,1008.86208676,1008.86208676,5.68434188608e-13,5.68434188608e-13,5.63440926237e-14,
+stream,DEPTH WATER IN,liquid_mol_s,1669.9545748,1676.29489215,6.34031735472,6.34031735472,0.379670049139,
+stream,DEPTH WATER IN,vapor_mol_s,347.769598721,341.429281367,-6.34031735472,6.34031735472,1.82313732369,
+stream,DEPTH WATER OUT,T_K,280.193282043,280.298310035,0.10502799195,0.10502799195,0.0374841220976,
+stream,DEPTH WATER OUT,P_Pa,101325,101325,0,0,0,
+stream,DEPTH WATER OUT,mass_kg_s,35.3563789201,35.3563789201,0,0,0,
+stream,DEPTH WATER OUT,mol_s,2017.72417352,2017.72417352,1.13686837722e-12,1.13686837722e-12,5.63440926237e-14,
+stream,DEPTH WATER OUT,h_kJ_kg,-1881.80431136,-1736.7844839,145.019827455,145.019827455,7.70642444486,
+stream,DEPTH WATER OUT,s_kJ_kgK,-5.35297779786,-5.2655747679,0.087403029959,0.087403029959,1.63279268586,
+stream,DEPTH WATER OUT,vapor_mol,0.190049562703,0.190958905455,0.000909342751859,0.000909342751859,0.478476634687,
+stream,DEPTH WATER OUT,vapor_mass,0.184745729733,0.185630081696,0.000884351963327,0.000884351963327,0.478686010555,
+stream,DEPTH WATER OUT,z_NH3,0.5,0.5,0,0,0,
+stream,DEPTH WATER OUT,z_H2O,0.5,0.5,0,0,0,
+stream,DEPTH WATER OUT,liquid_NH3,0.3834701082,0.38279763965,-0.000672468550011,0.000672468550011,0.175364007684,
+stream,DEPTH WATER OUT,liquid_H2O,0.6165298918,0.61720236035,0.00067246855001,0.00067246855001,0.109073146161,
+stream,DEPTH WATER OUT,vapor_NH3,0.996590659948,0.996554615639,-3.60443086018e-05,3.60443086018e-05,0.00361676163047,
+stream,DEPTH WATER OUT,vapor_H2O,0.00340934005211,0.00344538436071,3.60443086017e-05,3.60443086017e-05,1.0572224551,
+stream,DEPTH WATER OUT,T_C,7.04328204277,7.14831003472,0.10502799195,0.10502799195,0.0374841220976,Écart relatif sur Kelvin
+stream,DEPTH WATER OUT,P_atm,1,1,0,0,0,
+stream,DEPTH WATER OUT,mass_NH3_kg_s,17.1814459458,17.1814459458,0,0,0,
+stream,DEPTH WATER OUT,mass_H2O_kg_s,18.1749329743,18.1749329743,0,0,0,
+stream,DEPTH WATER OUT,vapor_kg_s,6.5319400243,6.56320750741,0.0312674831141,0.0312674831141,0.478686010555,
+stream,DEPTH WATER OUT,liquid_kg_s,28.8244388958,28.7931714127,-0.0312674831142,0.0312674831142,0.108475600261,
+stream,DEPTH WATER OUT,NH3_mol_s,1008.86208676,1008.86208676,5.68434188608e-13,5.68434188608e-13,5.63440926237e-14,
+stream,DEPTH WATER OUT,H2O_mol_s,1008.86208676,1008.86208676,5.68434188608e-13,5.68434188608e-13,5.63440926237e-14,
+stream,DEPTH WATER OUT,liquid_mol_s,1634.25657668,1632.42177383,-1.83480285244,1.83480285244,0.112271406988,
+stream,DEPTH WATER OUT,vapor_mol_s,383.467596832,385.302399685,1.83480285244,1.83480285244,0.478476634687,
+stream,SURFACE WATER IN,T_K,298.15,298.15,0,0,0,
+stream,SURFACE WATER IN,P_Pa,101325,101325,0,0,0,
+stream,SURFACE WATER IN,mass_kg_s,180.7714591,180.7714591,0,0,0,
+stream,SURFACE WATER IN,mol_s,10034.3407985,10034.3407985,3.45607986674e-11,3.45607986674e-11,3.44425203025e-13,
+stream,SURFACE WATER IN,h_kJ_kg,-2537.04208747,-2630.95218523,-93.9100977565,93.9100977565,3.70155852834,
+stream,SURFACE WATER IN,s_kJ_kgK,-6.83398650976,-7.09766145939,-0.263674949628,0.263674949628,3.85828899795,
+stream,SURFACE WATER IN,vapor_mol,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER IN,vapor_mass,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER IN,z_NH3,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER IN,z_H2O,1,1,0,0,0,
+stream,SURFACE WATER IN,liquid_NH3,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER IN,liquid_H2O,1,1,0,0,0,
+stream,SURFACE WATER IN,vapor_NH3,,,,,,Phase absente / non applicable
+stream,SURFACE WATER IN,vapor_H2O,,,,,,Phase absente / non applicable
+stream,SURFACE WATER IN,T_C,25,25,0,0,0,Écart relatif sur Kelvin
+stream,SURFACE WATER IN,P_atm,1,1,0,0,0,
+stream,SURFACE WATER IN,mass_NH3_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER IN,mass_H2O_kg_s,180.7714591,180.7714591,0,0,0,
+stream,SURFACE WATER IN,vapor_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER IN,liquid_kg_s,180.7714591,180.7714591,0,0,0,
+stream,SURFACE WATER IN,NH3_mol_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER IN,H2O_mol_s,10034.3407985,10034.3407985,3.45607986674e-11,3.45607986674e-11,3.44425203025e-13,
+stream,SURFACE WATER IN,liquid_mol_s,10034.3407985,10034.3407985,3.45607986674e-11,3.45607986674e-11,3.44425203025e-13,
+stream,SURFACE WATER IN,vapor_mol_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER OUT,T_K,296.584163322,296.825979516,0.241816193594,0.241816193594,0.081533751123,
+stream,SURFACE WATER OUT,P_Pa,101325,101325,0,0,0,
+stream,SURFACE WATER OUT,mass_kg_s,180.7714591,180.7714591,0,0,0,
+stream,SURFACE WATER OUT,mol_s,10034.3407985,10034.3407985,3.45607986674e-11,3.45607986674e-11,3.44425203025e-13,
+stream,SURFACE WATER OUT,h_kJ_kg,-2544.09810149,-2637.93999403,-93.841892542,93.841892542,3.68861139777,
+stream,SURFACE WATER OUT,s_kJ_kgK,-6.85771485977,-7.12115087096,-0.263436011186,0.263436011186,3.84145472032,
+stream,SURFACE WATER OUT,vapor_mol,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER OUT,vapor_mass,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER OUT,z_NH3,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER OUT,z_H2O,1,1,0,0,0,
+stream,SURFACE WATER OUT,liquid_NH3,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER OUT,liquid_H2O,1,1,0,0,0,
+stream,SURFACE WATER OUT,vapor_NH3,,,,,,Phase absente / non applicable
+stream,SURFACE WATER OUT,vapor_H2O,,,,,,Phase absente / non applicable
+stream,SURFACE WATER OUT,T_C,23.4341633223,23.6759795159,0.241816193594,0.241816193594,0.081533751123,Écart relatif sur Kelvin
+stream,SURFACE WATER OUT,P_atm,1,1,0,0,0,
+stream,SURFACE WATER OUT,mass_NH3_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER OUT,mass_H2O_kg_s,180.7714591,180.7714591,0,0,0,
+stream,SURFACE WATER OUT,vapor_kg_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER OUT,liquid_kg_s,180.7714591,180.7714591,0,0,0,
+stream,SURFACE WATER OUT,NH3_mol_s,0,0,0,0,,Référence nulle : écart relatif non défini
+stream,SURFACE WATER OUT,H2O_mol_s,10034.3407985,10034.3407985,3.45607986674e-11,3.45607986674e-11,3.44425203025e-13,
+stream,SURFACE WATER OUT,liquid_mol_s,10034.3407985,10034.3407985,3.45607986674e-11,3.45607986674e-11,3.44425203025e-13,
+stream,SURFACE WATER OUT,vapor_mol_s,0,0,0,0,,Référence nulle : écart relatif non défini
